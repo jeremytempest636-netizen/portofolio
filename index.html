@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Enrogel Jeremy Sibarani</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- DARK MODE TOGGLE -->
+  <div class="theme-toggle">
+    <input type="checkbox" id="darkToggle">
+    <label for="darkToggle" class="toggle-label">
+      <span class="sun">☀️</span>
+      <span class="moon">🌙</span>
+    </label>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="hero" data-aos="fade-down">
+    <img src="me.jpg" alt="Foto Profil" class="profile-img">
+
+    <h1>Enrogel Jeremy Sibarani</h1>
+    <p class="role">Front-End Developer</p>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/enrogel-jeremy-sibarani-1bba13389" target="_blank">LinkedIn</a>
+      <a href="https://github.com/jeremytempest636-netizen" target="_blank">GitHub</a>
+      <a href="mailto:sibaranienrogel@gmail.com">Email</a>
+    </div>
+  </header>
+
+
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" data-aos="fade-up">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+      <div class="about-bubble">
+        <img src="myself.jpg" class="about-img">
+
+        <p>
+          I am a Diploma 3 Computer Technology student at IT Del with strong interest and skills in
+          computer networking, server administration, and web-based system development.
+          I am experienced in configuring Linux-based services such as Nginx, SMTP, and MongoDB.
+          I also have hands-on experience with KVM virtualization, oVirt, and cybersecurity concepts,
+          supporting digital transformation in the Industry 4.0 era.
+          Additionally, I possess strong English comprehension in reading and listening.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ================= SKILLS ================= -->
+  <section class="skills" data-aos="fade-up">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-bubble" data-desc="I studied Networking at IT Del through Computer Network courses, hands-on Cisco and Mikrotik configuration, and various network troubleshooting tasks.">
+        <img src="networking.jpeg" class="skill-icon">
+        <span>Networking</span>
+      </div>
+
+      <div class="skill-bubble" data-desc="I learned Linux Server administration through system administration labs, managing Nginx, SMTP, permissions, and essential Linux services.">
+        <img src="linux.jpg" class="skill-icon">
+        <span>Linux Server</span>
+      </div>
+
+      <div class="skill-bubble" data-desc="I studied Web Development using HTML, CSS, JavaScript and expanded with PHP, Laravel, Next.js, and WordPress.">
+        <img src="webdev.jpg" class="skill-icon">
+        <span>Web Development</span>
+      </div>
+
+      <div class="skill-bubble" data-desc="I gained knowledge in Virtualization using KVM, oVirt, and implementing virtual server environments during projects.">
+        <img src="vm.jpg" class="skill-icon">
+        <span>Virtualization</span>
+      </div>
+
+      <div class="skill-bubble" data-desc="I learned MySQL and MongoDB through projects, including queries, schemas, and backend integration.">
+        <img src="database.jpg" class="skill-icon">
+        <span>Database Management</span>
+      </div>
+
+      <div class="skill-bubble" data-desc="I studied Android Studio independently and created the ChiliScan mobile application.">
+        <img src="android.jpeg" class="skill-icon">
+        <span>Application</span>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- ================= PROJECT SECTION ================= -->
+  <section class="projects" data-aos="fade-up">
+    <h2>My Project</h2>
+
+    <div class="project-wrapper">
+
+      <button class="arrow left" onclick="prevProject()">❮</button>
+      <button class="arrow right" onclick="nextProject()">❯</button>
+
+      <div class="project-scroll" id="projectScroll">
+
+        <!-- PROJECT 1 -->
+        <div class="project-card">
+          <img src="gambar1.jpg">
+          <h3>Landing Page Modern</h3>
+          <p>
+            I built a modern, responsive landing page using HTML, CSS, and JavaScript.
+            This project was created to hone my skills in creating a clean, structured,
+            and user-friendly website across various screen sizes.
+          </p>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card">
+          <img src="upgrade.jpg">
+          <h3>Todo App</h3>
+          <p>
+            The Todo App is an advanced task management application with priority system,
+            deadlines, filters, progress bar, dark mode, and localStorage integration.
+            Also includes JSON import/export.
+          </p>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card">
+          <img src="home.jpg">
+          <h3>MyShop – E-Commerce Web App</h3>
+          <p>
+            MyShop is a fully responsive e-commerce web application with product browsing,
+            filters, search, cart system, checkout process, and a complete admin dashboard.
+            Powered by Next.js + Tailwind CSS + Context API.
+          </p>
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div class="project-card">
+          <img src="chili.jpg">
+          <h3>ChiliScan App</h3>
+          <p>
+            ChiliScan is a Flutter mobile app that scans chili peppers and determines ripeness,
+            condition, and quality using camera image processing.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer-info">
+    <h3>Contact Information</h3>
+
+    <div class="footer-contact">
+      <p><strong>Email:</strong> sibaranienrogel@gmail.com</p>
+      <p><strong>Phone:</strong> +62 812-6179-5515</p>
+      <p><strong>Location:</strong> Indonesia</p>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://linkedin.com">LinkedIn</a>
+      <a href="https://github.com">GitHub</a>
+      <a href="mailto:sibaranienrogel@gmail.com">Email Me</a>
+    </div>
+
+    <p class="copyright">© 2025 Enrogel Jeremy Sibarani – All Rights Reserved.</p>
+  </footer>
+
+
+
+  <!-- ================= POPUP SKILL ================= -->
+  <div id="skillPopup" class="popup">
+    <div class="popup-content">
+      <span class="close-btn">&times;</span>
+      <h3 id="popupTitle"></h3>
+      <p id="popupDesc"></p>
+    </div>
+  </div>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+/* DARK MODE */
+const toggle = document.getElementById("darkToggle");
+const body = document.body;
+
+if (localStorage.getItem("darkMode") === "enabled") {
+  body.classList.add("dark");
+  toggle.checked = true;
+}
+
+toggle.addEventListener("change", () => {
+  if (toggle.checked) {
+    body.classList.add("dark");
+    localStorage.setItem("darkMode", "enabled");
+  } else {
+    body.classList.remove("dark");
+    localStorage.setItem("darkMode", "disabled");
+  }
+});
+
+
+/* ================= SKILL POPUP ================= */
+const skillBubbles = document.querySelectorAll(".skill-bubble");
+const popup = document.getElementById("skillPopup");
+const popupTitle = document.getElementById("popupTitle");
+const popupDesc = document.getElementById("popupDesc");
+const closeBtn = document.querySelector(".close-btn");
+
+skillBubbles.forEach(skill => {
+  skill.addEventListener("click", () => {
+    popupTitle.innerText = skill.querySelector("span").innerText;
+    popupDesc.innerText = skill.getAttribute("data-desc");
+    popup.style.display = "flex";
+  });
+});
+
+closeBtn.addEventListener("click", () => popup.style.display = "none");
+window.addEventListener("click", e => { if (e.target === popup) popup.style.display = "none"; });
+
+
+
+/* ================= PROJECT SLIDER ================= */
+let scrollBox = document.getElementById("projectScroll");
+let cardWidth = 0;
+
+function updateSize() {
+  let card = document.querySelector(".project-card");
+  cardWidth = card.offsetWidth + 30;
+}
+
+window.onload = updateSize;
+window.onresize = updateSize;
+
+function nextProject() {
+  scrollBox.scrollBy({ left: cardWidth, behavior: "smooth" });
+}
+
+function prevProject() {
+  scrollBox.scrollBy({ left: -cardWidth, behavior: "smooth" });
+}
+
+
+
+/* ================= AOS CUSTOM ================= */
+function aosScroll() {
+  const els = document.querySelectorAll("[data-aos]");
+  els.forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 50) {
+      el.classList.add("aos-animate");
+    }
+  });
+}
+
+window.addEventListener("scroll", aosScroll);
+window.addEventListener("load", aosScroll);
+</script>
+
+</body>
+</html>
